@@ -1,10 +1,10 @@
 {
     "name": "BraveDetector",
     "description": "Simple plugin that adds the Brave User Agent to tracking requests when detected",
-    "version": "0.2.1",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.0.0-b1,<6.0.0-b1"
+        "matomo": ">=6.0.0-b1,<7.0.0-b1"
     },
     "authors": [
         {
